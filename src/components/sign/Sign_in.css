@@ -1,0 +1,67 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.parent_sign_in {
+  background: linear-gradient(#ffe7de, #d9e0e4, #eef0f2);
+  height: 100%;
+  width: 100%;
+}
+.container {
+  border: black 2px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+.logo {
+  width: 197px;
+  height: 46px;
+  margin-top: 68px;
+}
+
+.form_sign_in {
+  margin-top: 50px;
+  border-radius: 5px;
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+
+  background-color: #ffffff;
+  width: 480px;
+  height: 320px;
+}
+.form_inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 400px;
+  height: 242px;
+}
+.form_inputs input {
+  padding: 10px 5px;
+  border: 1px solid rgb(192, 187, 187);
+  border-radius: 5px;
+
+  outline-color: rgb(192, 187, 187);
+}
+
+.form_button {
+  background-color: #fe6226;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  gap: 10px;
+  padding: 10px 0px;
+}
+.form_title {
+  padding: 15px 0px;
+  font-family: Urbanist;
+  font-style: SemiBold;
+  size: 30px;
+}
+.form_register {
+  padding-bottom: 20px;
+}

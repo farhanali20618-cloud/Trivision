@@ -2,6 +2,7 @@ import { useState } from "react";
 import logo from "../../assets/images/logo.svg";
 import "./Sign_in.css";
 import { Link } from "react-router-dom";
+import { percentage } from "../../utils/precentage";
 
 function Sign_in() {
   const [email, setEmail] = useState("");
